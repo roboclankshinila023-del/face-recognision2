@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Face + Uniform Recognition</title>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/face-api.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f0f4ff;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #0033cc;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        #cameraBox {
+            width: 720px;
+            height: 540px;
+            border: 3px solid #0033cc;
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        #video {
+            width: 720px;
+            height: 540px;
+        }
+
+        #canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .btn {
+            background-color: #0066ff;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 10px;
+            border: none;
+            font-size: 18px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #004ecc;
+        }
+
+        #result {
+            font-size: 22px;
+            margin-top: 20px;
+            color: #0033cc;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Face + Uniform Recognition</h1>
+
+    <div id="cameraBox">
+        <video id="video" autoplay muted></video>
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <button class="btn" id="recognizeBtn">Recognize Face</button>
+
+    <div id="result">Waiting...</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
